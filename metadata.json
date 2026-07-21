@@ -1,0 +1,6 @@
+{
+  "name": "ResumeCraft",
+  "description": "Create ATS-friendly resumes and cover letters in minutes. Get an ATS score, select from 50+ templates, manage with a Job Tracker, and export high-quality PDFs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
